@@ -1,34 +1,21 @@
-# Hola, soy Pep 👋
+<a href="README.md"><img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/gb.svg" width="24" alt="English"> <b>English</b></a> &nbsp;|&nbsp; <a href="README.es.md"><img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/es.svg" width="24" alt="Español"> Español</a> &nbsp;|&nbsp; <a href="README.ca.md"><img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/es-ct.svg" width="24" alt="Català"> Català</a>
 
-  **Desarrollador Full-Stack.** Construyo productos web de punta a punta:
-  del diseño a la arquitectura, del backend al deploy.
-  Fundador de **[Acelerai](https://www.acelerai.eu)**, software de cumplimiento para pymes españolas.
+# Hi, I'm Pep 👋
 
-  ### 🚀 Productos en producción
-  - **[Acelerai](https://www.acelerai.eu)** — Facturación VeriFactu + control horario para pymes.
-  - **[DiversIA](https://www.diversia.click)** — Inclusión laboral para talento neurodivergente (matching con IA, self-hosted, GDPR).
-  - **[Ladrones de Besos](https://www.ladronesdebesos.com)** — Homenajes a mascotas + donaciones (sin ánimo de lucro).
+**Full-Stack Developer.** I build web products end to end:
+from design to architecture, from backend to deploy.
+Founder of **[Acelerai](https://www.acelerai.eu)**, compliance software for Spanish SMEs.
 
-  ### 🛠️ Stack
-  `Python` · `FastAPI` · `Next.js` · `TypeScript` · `PostgreSQL` · `MongoDB` · `Docker` · Arquitectura Hexagonal
+### 🚀 Products in production
+- **[Acelerai](https://www.acelerai.eu)** — VeriFactu invoicing + time tracking for SMEs.
+- **[DiversIA](https://www.diversia.click)** — Workplace inclusion for neurodivergent talent (AI matching, self-hosted, GDPR).
+- **[Ladrones de Besos](https://www.ladronesdebesos.com)** — Pet tributes + donations (non-profit).
 
-  ### 📌 Open source destacado
-  - **[AceleraSEO](https://github.com/Pep190272/AceleraSEO)** — Estratega SEO autónomo (Sense/Decide/Act/Learn).
-  - **[Cleanacelerai](https://github.com/Pep190272/Cleanacelerai)** — Utilidad de escritorio con IA (Python + CustomTkinter).
+### 🛠️ Stack
+`Python` · `FastAPI` · `Next.js` · `TypeScript` · `PostgreSQL` · `MongoDB` · `Docker` · Hexagonal Architecture
 
-  📫 **Contacto:** info@acelerai.eu
+### 📌 Featured open source
+- **[AceleraSEO](https://github.com/Pep190272/AceleraSEO)** — Autonomous SEO strategist (Sense/Decide/Act/Learn).
+- **[Cleanacelerai](https://github.com/Pep190272/Cleanacelerai)** — Rule-based Windows desktop utility for file and bookmark cleanup (Python + CustomTkinter).
 
-<!--
-**Pep190272/Pep190272** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 **Contact:** info@acelerai.eu
